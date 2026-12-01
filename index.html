@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ecosystem 123 — Neon Finance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -25,6 +28,8 @@
             <a href="stocks.html">Stocks</a>
             <a href="eco-exit.html">Eco Exit</a>
             <a href="fintech.html">Fintech</a>
+            <a href="tokens.html">Tokens</a>
+            <a href="sitemap.html">Sitemap</a>
             <button id="theme-toggle" onclick="toggleTheme()">☀️ Day</button>
         </nav>
     </header>
@@ -34,10 +39,8 @@
         <h1 class="glitch" data-text="ECOSYSTEM 123">ECOSYSTEM <span class="neon-text">123</span></h1>
         <p class="subtitle">Eight tokens. One ecosystem. Infinite possibilities.</p>
 
-        <!-- Counter -->
         <div id="live-counters" class="counter-container"></div>
 
-        <!-- Floating decorations -->
         <div class="floating-items">
             <div class="float-item" style="left:10%; animation-delay:0s;">💎</div>
             <div class="float-item" style="left:25%; animation-delay:1s;">🪙</div>
@@ -88,6 +91,26 @@
         </div>
     </section>
 
+    <!-- Token pages -->
+    <section class="grid-section">
+        <div class="card" style="max-width: 1100px; margin: 0 auto;">
+            <h2>💠 Token Pages</h2>
+            <p style="color: var(--muted); font-size: 13px; margin-bottom: 16px;">
+                Each token has its own page with mint address, swaps, and ecosystem links.
+            </p>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px;">
+                <a href="token-11.html" class="btn-neon" style="text-align:center;">€11 Eleven →</a>
+                <a href="token-12.html" class="btn-neon" style="text-align:center;">€12 Twelve →</a>
+                <a href="token-three.html" class="btn-neon" style="text-align:center;">£THREE →</a>
+                <a href="token-two.html" class="btn-neon" style="text-align:center;">€TWO →</a>
+                <a href="token-exits.html" class="btn-neon" style="text-align:center;">$EXITS →</a>
+                <a href="token-ecod.html" class="btn-neon" style="text-align:center;">€ECOD →</a>
+                <a href="token-one.html" class="btn-neon" style="text-align:center;">$ONE →</a>
+                <a href="token-usds.html" class="btn-neon" style="text-align:center;">USDS →</a>
+            </div>
+        </div>
+    </section>
+
     <!-- Official Token Contracts -->
     <section class="grid-section">
         <div class="card" style="max-width: 1100px; margin: 0 auto; overflow-x: auto;">
@@ -110,7 +133,7 @@
                         <td style="padding: 10px;">
                             <a href="https://solscan.io/token/4mcB5ZxzRmMyfKGAga254GYYikRE4aXLQR17m3JdaFht" target="_blank" class="neon-text">Solscan</a> ·
                             <a href="https://jup.ag/swap/SOL-4mcB5ZxzRmMyfKGAga254GYYikRE4aXLQR17m3JdaFht" target="_blank" class="neon-text">Jupiter</a> ·
-                            <a href="https://opensea.io/token/solana/4mcB5ZxzRmMyfKGAga254GYYikRE4aXLQR17m3JdaFht" target="_blank" class="neon-text">OpenSea</a>
+                            <a href="token-11.html" class="neon-text">Page</a>
                         </td>
                     </tr>
                     <tr style="border-bottom: 1px solid var(--border);">
@@ -119,7 +142,7 @@
                         <td style="padding: 10px;">
                             <a href="https://solscan.io/token/AUxde1cCZPb4Gb1mtoB5phDEKjPrzNAVUBzECPkssKbx" target="_blank" class="neon-text">Solscan</a> ·
                             <a href="https://jup.ag/swap/SOL-AUxde1cCZPb4Gb1mtoB5phDEKjPrzNAVUBzECPkssKbx" target="_blank" class="neon-text">Jupiter</a> ·
-                            <a href="https://opensea.io/token/solana/AUxde1cCZPb4Gb1mtoB5phDEKjPrzNAVUBzECPkssKbx" target="_blank" class="neon-text">OpenSea</a>
+                            <a href="token-12.html" class="neon-text">Page</a>
                         </td>
                     </tr>
                     <tr style="border-bottom: 1px solid var(--border);">
@@ -128,7 +151,7 @@
                         <td style="padding: 10px;">
                             <a href="https://solscan.io/token/uM1kuvsLYauDQZh8g6RrNw3oLAfSAvgEojvJT5hCLNV" target="_blank" class="neon-text">Solscan</a> ·
                             <a href="https://jup.ag/swap/SOL-uM1kuvsLYauDQZh8g6RrNw3oLAfSAvgEojvJT5hCLNV" target="_blank" class="neon-text">Jupiter</a> ·
-                            <a href="https://opensea.io/token/solana/uM1kuvsLYauDQZh8g6RrNw3oLAfSAvgEojvJT5hCLNV" target="_blank" class="neon-text">OpenSea</a>
+                            <a href="token-three.html" class="neon-text">Page</a>
                         </td>
                     </tr>
                     <tr style="border-bottom: 1px solid var(--border);">
@@ -137,7 +160,7 @@
                         <td style="padding: 10px;">
                             <a href="https://solscan.io/token/H5kjSzmxW98iZ2Xvx7e45hxxyDjMYTk6z8aJfeFsj46d" target="_blank" class="neon-text">Solscan</a> ·
                             <a href="https://jup.ag/swap/SOL-H5kjSzmxW98iZ2Xvx7e45hxxyDjMYTk6z8aJfeFsj46d" target="_blank" class="neon-text">Jupiter</a> ·
-                            <a href="https://opensea.io/token/solana/H5kjSzmxW98iZ2Xvx7e45hxxyDjMYTk6z8aJfeFsj46d" target="_blank" class="neon-text">OpenSea</a>
+                            <a href="token-two.html" class="neon-text">Page</a>
                         </td>
                     </tr>
                     <tr style="border-bottom: 1px solid var(--border);">
@@ -146,7 +169,7 @@
                         <td style="padding: 10px;">
                             <a href="https://solscan.io/token/T8ivfr7tkk1nZzDe9LScyQaFdWFavkTyemYQqamMUVv" target="_blank" class="neon-text">Solscan</a> ·
                             <a href="https://jup.ag/swap/SOL-T8ivfr7tkk1nZzDe9LScyQaFdWFavkTyemYQqamMUVv" target="_blank" class="neon-text">Jupiter</a> ·
-                            <a href="https://opensea.io/token/solana/T8ivfr7tkk1nZzDe9LScyQaFdWFavkTyemYQqamMUVv" target="_blank" class="neon-text">OpenSea</a>
+                            <a href="token-exits.html" class="neon-text">Page</a>
                         </td>
                     </tr>
                     <tr style="border-bottom: 1px solid var(--border);">
@@ -155,7 +178,7 @@
                         <td style="padding: 10px;">
                             <a href="https://solscan.io/token/BPu5sM2LhYMRRPWajyWesDME8bt6ARpGHWm6Spm6UP9z" target="_blank" class="neon-text">Solscan</a> ·
                             <a href="https://jup.ag/swap/SOL-BPu5sM2LhYMRRPWajyWesDME8bt6ARpGHWm6Spm6UP9z" target="_blank" class="neon-text">Jupiter</a> ·
-                            <a href="https://opensea.io/token/solana/BPu5sM2LhYMRRPWajyWesDME8bt6ARpGHWm6Spm6UP9z" target="_blank" class="neon-text">OpenSea</a>
+                            <a href="token-ecod.html" class="neon-text">Page</a>
                         </td>
                     </tr>
                     <tr style="border-bottom: 1px solid var(--border);">
@@ -164,7 +187,7 @@
                         <td style="padding: 10px;">
                             <a href="https://solscan.io/token/CGn6yYGTUkctq9PqDdK6ALgfxTS1vTBr9NWBPuoNYmad" target="_blank" class="neon-text">Solscan</a> ·
                             <a href="https://jup.ag/swap/SOL-CGn6yYGTUkctq9PqDdK6ALgfxTS1vTBr9NWBPuoNYmad" target="_blank" class="neon-text">Jupiter</a> ·
-                            <a href="https://opensea.io/token/solana/CGn6yYGTUkctq9PqDdK6ALgfxTS1vTBr9NWBPuoNYmad" target="_blank" class="neon-text">OpenSea</a>
+                            <a href="token-one.html" class="neon-text">Page</a>
                         </td>
                     </tr>
                     <tr>
@@ -173,7 +196,7 @@
                         <td style="padding: 10px;">
                             <a href="https://solscan.io/token/7qWzqK88raSCKAA74mA1x2Y2UZiAh8FBtqntMASjdSXF" target="_blank" class="neon-text">Solscan</a> ·
                             <a href="https://jup.ag/swap/SOL-7qWzqK88raSCKAA74mA1x2Y2UZiAh8FBtqntMASjdSXF" target="_blank" class="neon-text">Jupiter</a> ·
-                            <a href="https://opensea.io/token/solana/7qWzqK88raSCKAA74mA1x2Y2UZiAh8FBtqntMASjdSXF" target="_blank" class="neon-text">OpenSea</a>
+                            <a href="token-usds.html" class="neon-text">Page</a>
                         </td>
                     </tr>
                 </tbody>
