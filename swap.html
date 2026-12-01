@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="night">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swaps — Ecosystem 123</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+    <div class="logo">🌐 ECOSYSTEM <span class="neon-text">123</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="swap.html" class="active">Swaps</a>
+        <a href="rwa.html">RWA</a>
+        <a href="marketplace.html">Marketplace</a>
+        <a href="stocks.html">Stocks</a>
+        <a href="eco-exit.html">Eco Exit</a>
+        <a href="fintech.html">Fintech</a>
+        <a href="tokens.html">Tokens</a>
+        <a href="sitemap.html">Sitemap</a>
+        <button id="theme-toggle" onclick="toggleTheme()">☀️ Day</button>
+    </nav>
+</header>
+<main class="hero">
+    <h1>🔄 <span class="neon-text">Swaps</span></h1>
+    <p class="subtitle">Instant exchange between ecosystem tokens</p>
+
+    <div class="grid-section" style="grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));">
+        <div class="card">
+            <h2>€11 ↔ €12</h2>
+            <p>Direct swap between Eleven and Twelve tokens. Fee: 0.3%. Liquidity provided on Meteora.</p>
+            <a href="https://jup.ag/swap/4mcB5ZxzRmMyfKGAga254GYYikRE4aXLQR17m3JdaFht-AUxde1cCZPb4Gb1mtoB5phDEKjPrzNAVUBzECPkssKbx" target="_blank" class="btn-neon">Swap on Jupiter →</a>
+        </div>
+        <div class="card">
+            <h2>€12 ↔ $EXITS</h2>
+            <p>Swap Twelve to Exits. Fee: 0.5%. Verify the mint addresses on Solscan before swapping.</p>
+            <a href="https://jup.ag/swap/AUxde1cCZPb4Gb1mtoB5phDEKjPrzNAVUBzECPkssKbx-T8ivfr7tkk1nZzDe9LScyQaFdWFavkTyemYQqamMUVv" target="_blank" class="btn-neon">Swap on Jupiter →</a>
+        </div>
+        <div class="card">
+            <h2>$EXITS ↔ USDS</h2>
+            <p>Swap Exits to USDShield. Fee: 0.4%. All tokens are Token-2022 on Solana.</p>
+            <a href="https://jup.ag/swap/T8ivfr7tkk1nZzDe9LScyQaFdWFavkTyemYQqamMUVv-7qWzqK88raSCKAA74mA1x2Y2UZiAh8FBtqntMASjdSXF" target="_blank" class="btn-neon">Swap on Jupiter →</a>
+        </div>
+        <div class="card">
+            <h2>All pairs → SOL</h2>
+            <p>Swap any ecosystem token to SOL via the Jupiter aggregator. Best rate, minimal slippage.</p>
+            <a href="https://jup.ag/" target="_blank" class="btn-neon">Open Jupiter →</a>
+        </div>
+    </div>
+
+    <div class="card" style="margin: 40px auto; max-width: 900px;">
+        <h2>📊 How Swaps Work</h2>
+        <ul style="margin-left: 20px; color: var(--muted); line-height: 1.8;">
+            <li><strong>Routing:</strong> Swaps go through the Jupiter aggregator (Solana), which finds the best rate across all DEXs (Raydium, Orca, Meteora).</li>
+            <li><strong>Fee:</strong> 0.3%–0.5% per trade. 30% of the fee goes to the Escape-Vault (for $EXITS), the rest to liquidity providers.</li>
+            <li><strong>Slippage:</strong> Configurable (0.5% by default). For large trades, 1–2% is recommended.</li>
+            <li><strong>Speed:</strong> Average confirmation time — 400 ms (Solana).</li>
+            <li><strong>Security:</strong> Non-custodial. Tokens never leave your wallet until the trade is confirmed.</li>
+        </ul>
+        <p style="margin-top: 18px; color: var(--muted); font-size: 13px;">
+            Always verify mint addresses on <a href="https://solscan.io/" target="_blank" class="neon-text">Solscan</a> before swapping.
+        </p>
+    </div>
+</main>
+<footer><p>© 2026 Ecosystem 123. Links lead to real DEX aggregators.</p></footer>
+<script src="theme.js"></script>
+</body>
+</html>
